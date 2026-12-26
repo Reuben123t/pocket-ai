@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+generated/
+.openclaw/
+memory/
+.tools/
+run-public-proxy.sh
+.env
+.env.*
+!.env.example
+*.token
+*.secret
+sample_digit.png
